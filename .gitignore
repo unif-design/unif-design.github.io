@@ -1,0 +1,8 @@
+node_modules/
+doc_build/
+.rspress/
+docs/icons/
+src/generated/
+*.log
+.DS_Store
+docs/public/icons/
